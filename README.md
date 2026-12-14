@@ -3,6 +3,7 @@
 <p align="center">
   <b>Prince Jorick Fajutagana</b> · CS @ Batangas State University · 🇵🇭<br/>
   <a href="https://princejorickfajutagana.vercel.app">Portfolio</a> ·
+  <a href="https://pjx-studio.vercel.app">PJX</a> ·
   <a href="https://www.linkedin.com/in/prince-jorick-fajutagana-258163218/">LinkedIn</a> ·
   <a href="mailto:princejorickfajutagana@gmail.com">Email</a>
 </p>
@@ -12,15 +13,20 @@ pj@batangas:~$ whoami
 first-year CS student who ships full-stack apps
 
 pj@batangas:~$ cat now.txt
-→ building LYRA     wearable that detects possible seizures + alerts caregivers
-→ pitching BIYAHE   CS Bootcamp finals, Dec 2026
-→ shipping Simula   free resume + interview guide for Filipino students
-→ open to           freelance web projects + internships
+→ building LYRA     seizure-alert wearable + caregiver app · UI/UX + local ML
+→ running PJX       my web studio · sites & apps for businesses that need one built
+→ open to           internships + hackathon teams
+
+pj@batangas:~$ cat shipped.txt
+✓ BIYAHE            zero-input student commuter disruption estimator · team lead
+✓ Simula            free resume builder + interview guide for Filipino students
+✓ FSH Lab Scheduler lab reservation system · senior high capstone
 
 pj@batangas:~$ cat wins.txt
-★ Top 4         CS Bootcamp: Build the Way Forward '26
-★ Hacker        AppBuildersPH Hackathon '26
-★ Completed     Harvard CS50x
+★ Top 6 / 19        Tech Connect: SYNC AIdeathon '26 · LYRA · ongoing
+★ 4th place         CS Bootcamp: Build the Way Forward '26 finals · BIYAHE
+★ Competed          AppBuildersPH Hackathon '26
+★ Completed         Harvard CS50x
 
 pj@batangas:~$ uname -a
 CachyOS + Hyprland · daily driver
@@ -40,13 +46,14 @@ CachyOS + Hyprland · daily driver
 
 ~~~
 lang     TypeScript · JavaScript · Python
-web      Next.js · React · Tailwind · NestJS · Supabase · PostgreSQL · MongoDB · Redis
+web      Next.js · React · Tailwind · NestJS
+data     Supabase · PostgreSQL · MongoDB · Redis
 mobile   React Native · Expo
 tools    Git · Docker · Vercel · Figma
 ~~~
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=PrinceJorick&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b0b0b&title_color=ffffff&text_color=a1a1a1&icon_color=ececec" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=PrinceJorick&show_icons=true&hide_border=true&bg_color=0b0b0b&title_color=ffffff&text_color=a1a1a1&icon_color=ececec" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrinceJorick&layout=compact&hide_border=true&bg_color=0b0b0b&title_color=ffffff&text_color=a1a1a1" />
 </p>
 
