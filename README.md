@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Prince Jorick Fajutagana</b> · CS @ Batangas State University · 🇵🇭<br/>
-  <a href="https://princejorickfajutagana.vercel.app">Portfolio</a> ·
+  <a href="https://princejorickfajutagana.dev">Portfolio</a> ·
   <a href="https://pjx-studio.vercel.app">PJX</a> ·
   <a href="https://www.linkedin.com/in/prince-jorick-fajutagana-258163218/">LinkedIn</a> ·
   <a href="mailto:princejorickfajutagana@gmail.com">Email</a>
