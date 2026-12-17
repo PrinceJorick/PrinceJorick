@@ -1,7 +1,7 @@
 <h1 align="center">PJ/</h1>
 
 <p align="center">
-  <b>Prince Jorick Fajutagana</b> · CS @ Batangas State University · 🇵🇭<br/>
+  <b>Prince Jorick Fajutagana</b> · Founder, PJX · GN Ventures · Theoraux · 🇵🇭<br/>
   <a href="https://princejorickfajutagana.dev">Portfolio</a> ·
   <a href="https://pjx-studio.vercel.app">PJX</a> ·
   <a href="https://www.linkedin.com/in/prince-jorick-fajutagana-258163218/">LinkedIn</a> ·
@@ -10,17 +10,19 @@
 
 ~~~console
 pj@batangas:~$ whoami
-first-year CS student who ships full-stack apps
+founder @ PJX · full-stack builder · working with GN Ventures & Theoraux
 
 pj@batangas:~$ cat now.txt
+→ leading PJX       web studio · sites & apps for businesses
+→ GN Ventures       AI engineering & web builds
+→ Theoraux          web & product collaborations
 → building LYRA     seizure-alert wearable + caregiver app · UI/UX + local ML
-→ running PJX       my web studio · sites & apps for businesses that need one built
-→ open to           internships + hackathon teams
+→ open to           client builds + collaborations
 
 pj@batangas:~$ cat shipped.txt
-✓ BIYAHE            zero-input student commuter disruption estimator · team lead
-✓ Simula            free resume builder + interview guide for Filipino students
-✓ FSH Lab Scheduler lab reservation system · senior high capstone
+✓ BIYAHE            zero-input commuter disruption estimator · team lead
+✓ Simula            free resume builder + interview guide
+✓ FSH Lab Scheduler lab reservation & scheduling system
 
 pj@batangas:~$ cat wins.txt
 ★ Top 6 / 19        Tech Connect: SYNC AIdeathon '26 · LYRA · ongoing
